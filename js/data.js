@@ -77,8 +77,8 @@ const SITE = {
   ],
 
   gallery: [
-    { caption: "킬레이 초기 스케치 & 의상 시트", image: "images/kilei.PNG" },
-    { caption: "킬레이 스타일 및 곡예 동작 스케치", image: "images/kilei2.jpg" },
+    { caption: "킬레이 초기 스케치 & 의상 시트", image: "images/Kilei.PNG" },
+    { caption: "킬레이 스타일 및 곡예 동작 스케치", image: "images/Kilei2.jpg" },
     { caption: "점피 초기 디자인 & 의상 스케치", image: "images/Jumpy.jpg" },
     { caption: "단원 라인업 스케치 시트", image: "images/CharacterAll.PNG" },
     { caption: "단원 컬러 라인업 시트", image: "images/CharacterAllf.PNG" },
