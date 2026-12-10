@@ -87,7 +87,7 @@ const SITE = {
     { caption: "캐러밴 내부", image: "images/캐러반 내부.PNG" },
     { caption: "캐러밴 외형", image: "images/캐러반 외형.PNG" },
     { caption: "그리미어 캐러반", image: "images/그리미어 캐러반 내부.PNG" },
-    { caption: "서커스 홍보 포스터", image: "images/서커스홍보포스터.PNG" },
+    { caption: "초기 서커스 홍보 포스터", image: "images/서커스홍보포스터.PNG" },
   ],
 
   outro: { title: "Their story is far from over.", text: "새로운 소식을 기대해 주세요." }
