@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VEIL CIRCUS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Sancreek&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 처음 접속할 때 열리는 커튼 -->
+  <div class="curtain" aria-hidden="true"><i></i><i></i></div>
+  <!-- 떠다니는 빛가루 -->
+  <canvas id="sparks" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <a class="brand" href="#top" data-text="siteName"></a>
+    <nav>
+      <a href="#world">세계관</a>
+      <a href="#characters">캐릭터</a>
+      <a href="#gallery">갤러리</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- 1. 첫 화면: 양옆 캐릭터 + 가운데 로고 -->
+    <section class="hero">
+      <div class="rays" aria-hidden="true"></div>
+      <div class="hero-char left" id="heroLeft"></div>
+      <div class="hero-center">
+        <div class="logo" id="logo"></div>
+        <h1><span data-text="hero.title"></span> <em data-text="hero.highlight"></em></h1>
+        <a class="btn" href="#characters">캐릭터 만나기</a>
+      </div>
+      <div class="hero-char right" id="heroRight"></div>
+      <a class="scroll-hint" href="#world" aria-label="아래로 이동">▼</a>
+    </section>
+
+    <!-- 밤하늘과 숲 실루엣 배너 (고정) -->
+    <div class="forest" aria-hidden="true"></div>
+
+    <!-- 2. 세계관 -->
+    <section id="world" class="section">
+      <h2 class="reveal">ABOUT</h2>
+      <p class="lead reveal" data-text="world.intro"></p>
+    </section>
+
+    <!-- 3. 캐릭터 -->
+    <section id="characters" class="section">
+      <h2 class="reveal">Troupe Member</h2>
+      <p class="lead reveal">카드를 누르면 자세한 설정이 열립니다.</p>
+      <div class="chars" id="charList"></div>
+    </section>
+
+    <!-- 4. 갤러리 -->
+    <section id="gallery" class="section">
+      <h2 class="reveal">THE ARCHIVE</h2>
+      <p class="lead reveal">캐릭터 초반 디자인과 서커스 배경 컨셉 스케치</p>
+      <div class="gallery" id="galleryList"></div>
+    </section>
+
+    <!-- 5. 마지막 안내 -->
+    <section class="outro">
+      <div id="floaters" aria-hidden="true"></div>
+      <div class="reveal">
+        <h2 data-text="outro.title"></h2>
+        <p data-text="outro.text"></p>
+        <a class="btn" href="#top">처음으로 ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> <span data-text="creator.name"></span>. All rights reserved.</footer>
+
+  <!-- 팝업 창 (캐릭터 상세 / 갤러리 확대) -->
+  <dialog id="modal">
+    <div class="bar"></div>
+    <button class="close" aria-label="닫기">✕</button>
+    <div id="modalBody"></div>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
